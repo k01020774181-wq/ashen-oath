@@ -1,0 +1,9 @@
+node_modules/
+downloads/
+build/
+outputs/
+.impeccable/
+*.keystore
+*.jks
+*.log
+local.properties
